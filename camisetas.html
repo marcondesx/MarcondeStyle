@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcondes Style</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    color:white;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:35px 20px;
+}
+
+header img{
+    width:150px;
+    margin-bottom:12px;
+}
+
+.title{
+    font-size:30px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.subtitle{
+    color:#aaa;
+    margin-top:8px;
+}
+
+.frase-venda{
+    margin-top:12px;
+    color:#25D366;
+    font-weight:600;
+}
+
+/* BANNER */
+.banner{
+    max-width:1100px;
+    margin:0 auto 30px;
+    padding:15px;
+    text-align:center;
+    background:linear-gradient(135deg,#25D366,#1ebe5d);
+    border-radius:12px;
+    font-weight:600;
+}
+
+/* TÍTULO */
+.colecao{
+    text-align:center;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+/* PRODUTOS */
+.produtos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#111;
+    padding:15px;
+    border-radius:16px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(37,211,102,0.2);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:contain;
+    background:#181818;
+    border-radius:12px;
+    padding:10px;
+}
+
+.nome{
+    font-weight:600;
+    margin:12px 0 6px;
+    font-size:16px;
+}
+
+.preco{
+    color:#25D366;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(135deg,#25D366,#1ebe5d);
+    padding:12px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+
+/* BENEFÍCIOS */
+.beneficios-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1100px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.beneficio-card{
+    background:#111;
+    padding:25px;
+    border-radius:16px;
+    text-align:center;
+}
+
+.beneficio-card h3{
+    color:#25D366;
+    margin-bottom:10px;
+}
+
+.beneficio-card p{
+    color:#bbb;
+    font-size:14px;
+}
+
+.frase-final{
+    text-align:center;
+    font-size:16px;
+    color:#25D366;
+    font-weight:600;
+    margin-bottom:30px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    color:#777;
+    border-top:1px solid #222;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="logo">
+    <h1 class="title">MARCONDES STYLE</h1>
+    <p class="subtitle">Estilo, qualidade e autenticidade</p>
+    <p class="frase-venda">🔥 Vista sua paixão com estilo e qualidade premium.</p>
+</header>
+
+<div class="banner">
+    🚚 Entregamos para todo o Brasil com rapidez e segurança
+</div>
+
+<h2 class="colecao">Coleção Premium</h2>
+
+<section class="produtos">
+
+    <div class="card"><img src="camiseta1.jpeg"><div class="nome">Camiseta Nike</div><div class="preco">R$75,90</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="camiseta2.jpeg"><div class="nome">Camiseta Nike</div><div class="preco">R$75,90</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="lacostepreta.jpeg"><div class="nome">Camiseta Lacoste Preta</div><div class="preco">R$70,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="Lacostebranca.jpeg"><div class="nome">Camiseta Lacoste Branca</div><div class="preco">R$70,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="LOUISVUITTONpreta.jpeg"><div class="nome">Louis Vuitton Preta</div><div class="preco">R$70,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="LOUIS VUITTON branca.jpeg"><div class="nome">Louis Vuitton Branca</div><div class="preco">R$70,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="LOUIS VUITTONmarrom.jpeg"><div class="nome">Louis Vuitton Marrom Café</div><div class="preco">R$70,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+
+    <div class="card"><img src="CAMISETA QUIKS 1.jpeg"><div class="nome">CAMISETA QUIKS 1</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="CAMISETA QUIKS 2.jpeg"><div class="nome">CAMISETA QUIKS 2</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="CAMISETA QUIKS 3.jpeg"><div class="nome">CAMISETA QUIKS 3</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="CAMISETA QUIKS 4.jpeg"><div class="nome">CAMISETA QUIKS 4</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="CAMISETA QUIKS 5.jpeg"><div class="nome">CAMISETA QUIKS 5</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="CAMISETA QUIKS 6.jpeg"><div class="nome">CAMISETA QUIKS 6</div><div class="preco">R$60,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    
+     <div class="card"><img src="nikebranca.jpeg"><div class="nome">CAMISETA NIKE BRANCA</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="nikepreta.jpeg"><div class="nome">CAMISETA NIKE PRETA</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="nikeduascor.jpeg"><div class="nome">CAMISETA NIKE</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="nikemarrom.jpeg"><div class="nome">CAMISETA NIKE</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="adidaspreta.jpeg"><div class="nome">CAMISETA ADIDAS 5</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    <div class="card"><img src="camisahugoboss.jpeg"><div class="nome">CAMISETA HUGO BOSS</div><div class="preco">R$75,00</div><a href="https://wa.me/5543999658281" class="btn">Comprar</a></div>
+    
+
+</section>
+
+<div class="beneficios-grid">
+    <div class="beneficio-card">
+        <h3>✅ Produtos de Qualidade</h3>
+        <p>Material premium e excelente acabamento.</p>
+    </div>
+
+    <div class="beneficio-card">
+        <h3>🚚 Entrega Nacional</h3>
+        <p>Enviamos para todo o Brasil com rapidez e segurança.</p>
+    </div>
+
+    <div class="beneficio-card">
+        <h3>🔒 Compra Segura</h3>
+        <p>Pagamento seguro e atendimento via WhatsApp.</p>
+    </div>
+</div>
+
+<p class="frase-final">
+    ⚡ Garanta já sua camiseta e receba em casa com segurança e rapidez.
+</p>
+
+<footer>
+    © 2026 Marcondes Style | @marcondesstyle
+</footer>
+
+</body>
+</html>

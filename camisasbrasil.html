@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcondes Style</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    color: white;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px 20px 25px;
+}
+
+header img {
+    width: 150px;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #aaa;
+    margin-top: 8px;
+}
+
+/* BANNER */
+.banner {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    padding: 15px;
+    background: linear-gradient(135deg, #25D366, #1ebe5d);
+    text-align: center;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.25);
+}
+
+/* TÍTULO */
+.colecao {
+    text-align: center;
+    font-size: 24px;
+    margin: 30px 0 10px;
+    font-weight: 600;
+}
+
+/* GRID PRODUTOS */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(145deg, #111, #1d1d1d);
+    border-radius: 18px;
+    padding: 16px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(37,211,102,0.15);
+}
+
+/* IMAGENS */
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #111;
+    padding: 10px;
+    border-radius: 14px;
+}
+
+/* TEXTOS */
+.nome {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 14px 0 6px;
+}
+
+.preco {
+    font-size: 18px;
+    color: #25D366;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+/* BOTÃO */
+.btn {
+    display: block;
+    background: linear-gradient(135deg, #25D366, #1ebe5d);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    opacity: 0.95;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    color: #777;
+    font-size: 13px;
+    margin-top: 30px;
+    border-top: 1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Marcondes Style">
+    <h1 class="title">MARCONDES STYLE</h1>
+    <p class="subtitle">Estilo, qualidade e autenticidade em cada detalhe</p>
+</header>
+
+<div class="banner">
+    🚚 Entregamos para todo o Brasil com segurança e rapidez
+</div>
+
+<h2 class="colecao">Coleção Brasil 2026/RETRO</h2>
+
+<section class="produtos">
+
+    <div class="card">
+        <img src="brasilamarela.jpeg" alt="Camisa Brasil Amarela">
+        <div class="nome">Camisa Brasil Amarela</div>
+        <div class="preco">R$ 199,90</div>
+        <a href="https://wa.me/5543999658281?text=Olá,%20quero%20a%20Camisa%20Brasil%20Amarela" class="btn">
+            Comprar no WhatsApp
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="brasilazul.png" alt="Camisa Brasil Azul">
+        <div class="nome">Camisa Brasil Azul</div>
+        <div class="preco">R$ 179,90</div>
+        <a href="https://wa.me/5543999658281?text=Olá,%20quero%20a%20Camisa%20Brasil%20Azul" class="btn">
+            Comprar no WhatsApp
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="retroamarela.jpeg" alt="Camisa Brasil Preta">
+        <div class="nome">Camisa Brasil Preta</div>
+        <div class="preco">R$ 175,90</div>
+        <a href="https://wa.me/5543999658281?text=Olá,%20quero%20a%20Camisa%20Brasil%20Preta" class="btn">
+            Comprar no WhatsApp
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="retroazul.jpeg" alt="Camisa Brasil Branca">
+        <div class="nome">Camisa Brasil Branca</div>
+        <div class="preco">R$ 175,90</div>
+        <a href="https://wa.me/5543999658281?text=Olá,%20quero%20a%20Camisa%20Brasil%20Branca" class="btn">
+            Comprar no WhatsApp
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Marcondes Style <br>
+    Instagram: @marcondesstyle
+</footer>
+
+</body>
+</html>
